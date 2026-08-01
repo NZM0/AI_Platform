@@ -1,4 +1,4 @@
-import { AutoProcessor, Gemma4ForConditionalGeneration, TextStreamer, env } from "../../node_modules/@huggingface/transformers/dist/transformers.js";
+import { AutoProcessor, Gemma4ForConditionalGeneration, TextStreamer, env } from "../node_modules/@huggingface/transformers/dist/transformers.js";
 
 
 const modelId = "onnx-community/gemma-4-E2B-it-ONNX";
