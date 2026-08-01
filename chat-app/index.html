@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Chat Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="app">
+
+    <header id="header">
+
+        <div id="header-title">
+            Chat Clone
+        </div>
+
+        <div id="header-spacer"></div>
+
+        <button id="donate-btn" onclick="location.href='https://buy.stripe.com/28E28r0EB0Ac5Kg5rIao800'">
+            ❤️ Donate
+        </button>
+
+    </header>
+
+    <div id="content">
+
+    <!-- ===== Sidebar ===== -->
+
+    <aside id="sidebar">
+
+        <button id="new-chat-btn">
+            ＋ New Chat
+        </button>
+
+        <button id="theme-btn">
+            🌙 Dark Mode
+        </button>
+
+            <hr>
+
+        <button id="download-btn">
+            💾 Save Backup
+        </button>
+
+        <button id="upload-btn">
+            📂 Load Backup
+        </button>
+
+        <button id="delete-btn">
+            🗑 Delete All
+        </button>
+
+        <input
+            id="file-input"
+            type="file"
+            accept=".json"
+            hidden
+        >
+
+        <hr>
+
+        <div id="chat-list">
+            <!-- チャット一覧 -->
+        </div>
+
+    </aside>
+
+    <!-- ===== Main ===== -->
+
+    <main id="main">
+
+        <!-- メッセージ -->
+
+        <div id="messages">
+            <!-- メッセージ一覧 -->
+        </div>
+
+        <!-- 入力欄 -->
+
+        <div id="input-area">
+
+            <textarea
+                id="prompt"
+                rows="1"
+                placeholder="メッセージを送信..."
+            ></textarea>
+
+            <button id="send-btn">
+                ↑
+            </button>
+
+        </div>
+
+    </main>
+
+    </div>
+
+</div>
+
+</body>
+
+<script type="module" src="script.js"></script>
+
+</html>

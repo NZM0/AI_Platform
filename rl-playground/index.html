@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>RL Playground</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- ========================= -->
+    <!-- Title -->
+    <!-- ========================= -->
+
+    <header id="titlebar">
+
+        <div class="title">
+            RL Playground
+        </div>
+
+        <div id="status">
+            Ready
+        </div>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- Main -->
+    <!-- ========================= -->
+
+    <main id="main">
+
+        <!-- ========================= -->
+        <!-- Left -->
+        <!-- ========================= -->
+
+        <section id="left-panel">
+
+            <section id="canvas-container"></section>
+
+            <section id="plots">
+
+                <div id="reward-plot"></div>
+
+                <div id="length-plot"></div>
+
+            </section>
+
+        </section>
+
+        <!-- ========================= -->
+        <!-- Sidebar -->
+        <!-- ========================= -->
+
+        <aside id="sidebar">
+
+            <!-- ===================== -->
+            <!-- Tabs -->
+            <!-- ===================== -->
+
+            <div class="tabs">
+
+                <button
+                    id="run-tab"
+                    class="tab active"
+                >
+                    Run
+                </button>
+
+                <button
+                    id="learn-tab"
+                    class="tab"
+                >
+                    Learn
+                </button>
+
+            </div>
+
+            <!-- ===================== -->
+            <!-- Run -->
+            <!-- ===================== -->
+
+            <div id="run-panel">
+
+                <div class="panel">
+
+                    <h3>Model</h3>
+
+                    <select id="run-model-select">
+
+                        <option value="random">
+                            Random
+                        </option>
+
+                        <option value="actor-critic">
+                            Actor-Critic
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="panel">
+
+                    <button id="start-button">
+                        ▶ Start
+                    </button>
+
+                    <button id="pause-button">
+                        ⏸ Pause
+                    </button>
+
+                    <button id="reset-button">
+                        ↺ Reset
+                    </button>
+
+                </div>
+
+                <div class="panel">
+
+                    <div>
+                        <span>Episode</span>
+                        <span id="episode-value">0</span>
+                    </div>
+
+                    <div>
+                        <span>Step</span>
+                        <span id="step-value">0</span>
+                    </div>
+
+                    <div>
+                        <span>Reward</span>
+                        <span id="reward-value">0.00</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ===================== -->
+            <!-- Learn -->
+            <!-- ===================== -->
+
+            <div
+                id="learn-panel"
+                class="hidden"
+            >
+
+                <div class="panel">
+
+                    <h3>Model</h3>
+
+                    <select id="learn-model-select">
+
+                        <option value="actor-critic">
+                            Actor-Critic
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="panel">
+
+                    <h3>Reward</h3>
+
+                    <select id="reward-select">
+
+                        <option value="default">
+                            Default
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="panel">
+
+                    <button id="train-button">
+                        ▶ Train
+                    </button>
+
+                    <button id="stop-training-button">
+                        ⏸ Stop
+                    </button>
+
+                </div>
+
+                <div class="panel">
+
+                    <button id="save-model-button">
+                        💾 Save Model
+                    </button>
+
+                    <button id="load-model-button">
+                        📂 Load Model
+                    </button>
+
+                </div>
+
+                <div class="panel">
+
+                    <div>
+                        <span>Episode</span>
+                        <span id="learn-episode-value">0</span>
+                    </div>
+
+                    <div>
+                        <span>Step</span>
+                        <span id="learn-step-value">0</span>
+                    </div>
+
+                    <div>
+                        <span>Reward</span>
+                        <span id="learn-reward-value">0.00</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+</div>
+
+<!-- ========================================= -->
+<!-- Core -->
+<!-- ========================================= -->
+
+<script src="js/events.js"></script>
+
+<!-- ========================================= -->
+<!-- Environment -->
+<!-- ========================================= -->
+
+<script src="js/agent.js"></script>
+<script src="js/env.js"></script>
+<script src="js/observation.js"></script>
+
+<!-- ========================================= -->
+<!-- Models -->
+<!-- ========================================= -->
+
+<script src="js/models/base_model.js"></script>
+<script src="js/models/random_model.js"></script>
+<script src="js/models/actor_critic_model.js"></script>
+
+<!-- ========================================= -->
+<!-- Rewards -->
+<!-- ========================================= -->
+
+<!--
+<script src="js/rewards/base_reward.js"></script>
+<script src="js/rewards/default_reward.js"></script>
+-->
+
+<!-- ========================================= -->
+<!-- Trainer -->
+<!-- ========================================= -->
+
+<script src="js/trainer.js"></script>
+
+<!-- ========================================= -->
+<!-- UI -->
+<!-- ========================================= -->
+
+<script src="js/plots.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>

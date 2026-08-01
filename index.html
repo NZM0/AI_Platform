@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ===================================================== -->
+    <!-- Background -->
+    <!-- ===================================================== -->
+
+    <div class="background">
+
+        <div class="gradient gradient1"></div>
+        <div class="gradient gradient2"></div>
+
+        <div class="grid"></div>
+
+        <div id="particles"></div>
+
+    </div>
+
+    <!-- <div class="noise"></div> -->
+
+
+
+    <!-- ===================================================== -->
+    <!-- Header -->
+    <!-- ===================================================== -->
+
+    <header>
+
+        <div class="logo">
+
+            <div class="logo-icon"></div>
+
+            <span data-i18n="site.name"></span>
+
+        </div>
+
+
+        <nav>
+
+            <a href="#" data-i18n="nav.home"></a>
+
+            <a href="#apps" data-i18n="nav.apps"></a>
+
+            <a href="#" data-i18n="nav.about"></a>
+
+        </nav>
+
+
+        <div class="header-tools">
+
+            <div class="language-switch">
+
+                <button
+                    class="language-option active"
+                    data-lang="en">
+
+                    EN
+
+                </button>
+
+                <button
+                    class="language-option"
+                    data-lang="ja">
+
+                    JA
+
+                </button>
+
+            </div>
+
+            <a
+                href="https://buy.stripe.com/28E28r0EB0Ac5Kg5rIao800"
+                class="support-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <span class="support-btn-icon">♥</span>
+                <span data-i18n="hero.support">Support this project</span>
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ===================================================== -->
+    <!-- Hero -->
+    <!-- ===================================================== -->
+
+    <section class="hero fade-in">
+
+        <div class="hero-content">
+
+            <span
+                class="hero-badge"
+                data-i18n="hero.badge">
+            </span>
+
+            <h1 data-i18n="hero.title"></h1>
+
+            <p data-i18n="hero.description"></p>
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#apps"
+                    class="primary-button"
+                    data-i18n="hero.explore">
+                </a>
+
+                <a
+                    href="#"
+                    class="secondary-button"
+                    data-i18n="hero.learn">
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- AI Core -->
+
+        <div class="hero-visual">
+
+            <svg
+                class="ai-core"
+                viewBox="0 0 600 600">
+
+                <!-- Lines -->
+
+                <g class="links">
+
+                    <line x1="300" y1="140" x2="210" y2="230"/>
+
+                    <line x1="300" y1="140" x2="390" y2="230"/>
+
+                    <line x1="210" y1="230" x2="160" y2="360"/>
+
+                    <line x1="390" y1="230" x2="440" y2="360"/>
+
+                    <line x1="160" y1="360" x2="300" y2="460"/>
+
+                    <line x1="440" y1="360" x2="300" y2="460"/>
+
+                    <line x1="210" y1="230" x2="300" y2="300"/>
+
+                    <line x1="390" y1="230" x2="300" y2="300"/>
+
+                    <line x1="160" y1="360" x2="300" y2="300"/>
+
+                    <line x1="440" y1="360" x2="300" y2="300"/>
+
+                    <line x1="300" y1="460" x2="300" y2="300"/>
+
+                </g>
+
+                <!-- Center -->
+
+                <circle
+                    class="center-node"
+                    cx="300"
+                    cy="300"
+                    r="22"/>
+
+                <!-- Nodes -->
+
+                <circle class="node" cx="300" cy="140" r="10"/>
+
+                <circle class="node" cx="210" cy="230" r="10"/>
+
+                <circle class="node" cx="390" cy="230" r="10"/>
+
+                <circle class="node" cx="160" cy="360" r="10"/>
+
+                <circle class="node" cx="440" cy="360" r="10"/>
+
+                <circle class="node" cx="300" cy="460" r="10"/>
+
+            </svg>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===================================================== -->
+    <!-- Apps -->
+    <!-- ===================================================== -->
+
+    <section
+        class="apps fade-in"
+        id="apps">
+
+        <div class="section-title">
+
+            <span data-i18n="apps.badge"></span>
+
+            <h2 data-i18n="apps.title"></h2>
+
+            <p data-i18n="apps.description"></p>
+
+        </div>
+
+
+        <div
+            id="app-grid"
+            class="app-grid">
+
+            <!-- JavaScriptで生成 -->
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ===================================================== -->
+    <!-- Feature -->
+    <!-- ===================================================== -->
+
+    <section class="features fade-in">
+
+        <div class="feature">
+
+            <h3 data-i18n="features.fastTitle"></h3>
+
+            <p data-i18n="features.fast"></p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <h3 data-i18n="features.privateTitle"></h3>
+
+            <p data-i18n="features.private"></p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <h3 data-i18n="features.funTitle"></h3>
+
+            <p data-i18n="features.fun"></p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <h3 data-i18n="features.expandableTitle"></h3>
+
+            <p data-i18n="features.expandable"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- Footer -->
+    <!-- ===================================================== -->
+
+    <footer class="fade-in">
+
+        <h2 data-i18n="site.name"></h2>
+
+        <p data-i18n="footer.slogan"></p>
+
+        <span data-i18n="footer.copyright"></span>
+
+    </footer>
+
+
+
+    <!-- ===================================================== -->
+    <!-- JavaScript -->
+    <!-- ===================================================== -->
+
+    <script type="module" src="script.js"></script>
+    <script type="module" src="/js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+body{
+    margin:0;
+    background:#222;
+    color:white;
+    text-align:center;
+    font-family:sans-serif;
+}
+
+h2{
+    margin:20px;
+}
+
+#container{
+    position:relative;
+    display:inline-block;
+}
+
+video{
+    width:800px;
+    max-width:95vw;
+    border-radius:10px;
+}
+
+canvas{
+    position:absolute;
+    left:0;
+    top:0;
+    pointer-events:none;
+}
+
+#status{
+    margin-top:15px;
+    font-size:18px;
+}

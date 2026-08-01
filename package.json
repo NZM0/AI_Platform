@@ -1,0 +1,16 @@
+{
+  "name": "ai_platform",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
+    "@tensorflow/tfjs": "^4.22.0"
+  }
+}
